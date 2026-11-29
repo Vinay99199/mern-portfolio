@@ -23,7 +23,7 @@
     "title": "AVONEX – Verified Smart Ride-Sharing Platform",
     "description": "A verified carpooling platform for employees and students with secure authentication, organization verification, driver approval, ride creation, seat booking, and booking management.",
     "githubLink": "https://github.com/Vinay99199/ride-share",
-    "liveLink": "",
+    "liveLink": "https://avonex-ivory.vercel.app",
     "featured": true,
     "featuredOrder": 3,
     "displayOrder": 3

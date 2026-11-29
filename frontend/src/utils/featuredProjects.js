@@ -5,7 +5,7 @@ export const avonexProject = {
     "A verified carpooling platform for employees and students with secure authentication, organization verification, driver approval, ride creation, seat booking, and booking management.",
   image: "",
   githubLink: "https://github.com/Vinay99199/ride-share",
-  liveLink: "",
+  liveLink: "https://avonex-ivory.vercel.app",
   featured: true,
   featuredOrder: 3,
   displayOrder: 3,
@@ -16,5 +16,11 @@ export function ensureAvonexProject(projects) {
     project.title?.toLowerCase().includes("avonex")
   );
 
-  return hasAvonex ? projects : [...projects, avonexProject];
+  if (!hasAvonex) return [...projects, avonexProject];
+
+  return projects.map((project) =>
+    project.title?.toLowerCase().includes("avonex") && !project.liveLink
+      ? { ...project, liveLink: avonexProject.liveLink }
+      : project
+  );
 }
